@@ -1,4 +1,4 @@
-function editLinks(twitter = "https://x.com/LargeLunchModel", pumpFun = "https://pump.fun") {
+function editLinks(twitter = "https://x.com/LargeLunchModel", pumpFun = "https://pump.fun/coin/EwRU4qYLy5caVDTJ8uzaBn9WgkGhUAew4fSji1tFpump") {
   document.querySelectorAll('[data-link="twitter"]').forEach(link => { link.href = twitter; });
   document.querySelectorAll('[data-link="pump"]').forEach(link => { link.href = pumpFun; });
 }
